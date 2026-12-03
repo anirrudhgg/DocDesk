@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "docdesk"
+version = "0.1.0"
+description = "Self-hosted document assistant for small businesses"
+readme = "README.md"
+requires-python = ">=3.13"
+license = "MIT"
+authors = [{ name = "Anirudh Gopishankar" }]
+dependencies = [
+    "fastapi>=0.165",
+    "uvicorn[standard]>=0.55",
+    "pydantic-settings>=2.16",
+]
+[project.optional-dependencies]
+dev = [
+    "pytest>=9.2",
+    "httpx>=0.29",
+    "ruff>=0.17",
+]
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
