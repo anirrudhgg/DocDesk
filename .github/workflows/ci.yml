@@ -18,6 +18,8 @@ jobs:
           python-version: "3.12"
       - run: python -m pip install --upgrade pip
       - run: pip install -e . --group dev
+      - run: cp .env.example .env
+      - run: docker compose up --detach --wait db
       - run: ruff check .
       - run: ruff format --check .
       - run: mypy .
