@@ -1,6 +1,6 @@
 # DocDesk
 
- [![CI](https://github.com/anirrudhgg/DocDesk/actions/workflows/ci.yml/badge.svg)](https://github.com/anirrudhgg/DocDesk/actions/workflows/ci.yml)
+[![CI](https://github.com/anirrudhgg/DocDesk/actions/workflows/ci.yml/badge.svg)](https://github.com/anirrudhgg/DocDesk/actions/workflows/ci.yml)
 
 > 🚧 **In active development.** v1.0 is planned for March 2027.
 
