@@ -1,9 +1,16 @@
-from fastapi import FastAPI
+from typing import Annotated
+
+from fastapi import Depends, FastAPI
+from sqlalchemy import text
+from sqlalchemy.orm import Session
+
+from app.db import get_session
 
 app = FastAPI(title="DocDesk")
 
 
 @app.get("/health")
-def health() -> dict[str, str]:
-    """Report that the API is running."""
+def health(session: Annotated[Session, Depends(get_session)]) -> dict[str, str]:
+    """Report that the API is running and can reach the database."""
+    session.execute(text("SELECT 1"))
     return {"status": "ok"}
