@@ -1,5 +1,7 @@
 # DocDesk
 
+[![CI](https://github.com/anirrudhgg/DocDesk/actions/workflows/ci.yml/badge.svg)](https://github.com/anirrudhgg/DocDesk/actions/workflows/ci.yml)
+
 > 🚧 **In active development.** v1.0 is planned for March 2027.
 
 A self-hosted document assistant for small businesses. Staff upload their manuals, policies and contracts, then ask questions in German or English and get answers with numbered citations. If the documents don't contain the answer, DocDesk says so instead of guessing.
